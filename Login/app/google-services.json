@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "367938241910",
+    "project_id": "sistema-citas-de-barberia",
+    "storage_bucket": "sistema-citas-de-barberia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367938241910:android:c92c78f435d5728477e657",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "367938241910-9lc2sfc0t243alr10k07rbjlfs525maf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.login",
+            "certificate_hash": "a393f955200c07d00183340825e9cf571bbb443a"
+          }
+        },
+        {
+          "client_id": "367938241910-8j00m0fi0b5cknsmfi5gqs6bjlsshut1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByXzMww1M6NOZjB60xXpF8UYm3r4_7Aco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "367938241910-8j00m0fi0b5cknsmfi5gqs6bjlsshut1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
